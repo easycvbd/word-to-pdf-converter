@@ -1,48 +1,32 @@
-# 📄 Word to PDF Converter — Easy CV BD | Word থেকে PDF কনভার্টার অনলাইন
+# ওয়ার্ড ফাইল PDF করুন অনলাইনে — Word to PDF Converter Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+CV, cover letter বা চাকরির আবেদনের ডকুমেন্ট পাঠাতে হলে PDF ফরম্যাটই সবচেয়ে নির্ভরযোগ্য। Easy CV BD-এর **Word to PDF converter**-এ MS Word (.docx) ফাইল upload করলেই আসল layout ও fontসহ live preview খুলে যায়; সেখান থেকে **Print / Save as PDF** করে PDF সংরক্ষণ করা যায় — লগইন বা software ছাড়াই, মোবাইল থেকেও।
 
-**Convert Word DOC/DOCX to PDF online** with Easy CV BD — for Bangladesh CV, application letter and office documents.
+👉 **[Word ফাইল PDF করুন](https://easycvbd.com/tools/word-to-pdf.php)**
 
-**Easy CV BD দিয়ে অনলাইনে Word DOC/DOCX থেকে PDF বানান** — বাংলাদেশের সিভি, আবেদনপত্র ও অফিস ডকুমেন্টের জন্য।
+## টুলটিতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **আসল layoutসহ preview** — ফাইলটি অরিজিনাল লেআউট ও fontসহ অনলাইনে খুলে দেখা যায়
+- **বাংলা font সমর্থন** — বাংলা লেখা ও পেজ লেআউট ঠিক রেখে preview হয়
+- **Print / Save as PDF** — preview থেকে সরাসরি PDF হিসেবে সেভ করা যায় (এক ক্লিকে download নয়)
+- **লগইন লাগে না** — ফাইল সিলেক্ট করলেই কাজ শুরু
+- **মোবাইলে চলে** — ফোন থেকেও Word ফাইল PDF করা যায়
 
-## 🔗 Links / লিংক
+## কীভাবে ব্যবহার করবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/word-to-pdf.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+1. বক্সে আপনার **.docx** Word ফাইলটি ড্রপ করুন বা ক্লিক করে সিলেক্ট করুন।
+2. Live preview-তে layout ও font ঠিক আছে কিনা দেখুন।
+3. **Print / Save as PDF** অপশন থেকে PDF সংরক্ষণ করুন।
+4. তৈরি PDF আবেদনে upload করুন।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## সাধারণ প্রশ্ন
 
-| English | বাংলা |
-|---|---|
-| DOC/DOCX to PDF online | DOC/DOCX থেকে PDF অনলাইনে |
-| CV & application documents | সিভি ও আবেদন ডকুমেন্ট |
-| Fast download | দ্রুত ডাউনলোড |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+**কোন ফরম্যাট চলবে?**
+শুধু .docx ফাইল; পুরোনো .doc থাকলে আগে .docx আকারে সেভ করে নিন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+**PDF থেকে আবার Word লাগলে?**
+[PDF to Word Converter](https://easycvbd.com/tools/pdf-to-word.php) ব্যবহার করুন।
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 📁 Upload Word file. / Word ফাইল আপলোড করুন।
-3. ✅ Convert and download PDF. / কনভার্ট করে PDF ডাউনলোড করুন।
+---
 
-## 🖼️ Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-`word to pdf` · `docx to pdf bangladesh` · `Word থেকে PDF` · `ডক টু পিডিএফ` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Mobile use? | মোবাইলে চলবে কি? | ✅ Yes. / হ্যাঁ। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — Word to PDF, CV ও document tools: [easycvbd.com](https://easycvbd.com/)*
